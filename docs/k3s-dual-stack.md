@@ -177,8 +177,9 @@ blockiert werden. Layer 2 genügt; BGP ist nicht erforderlich.
 
 Keine WAN-Weiterleitung auf `.241`, Anwendungs-Services oder NodePorts einrichten.
 Kubernetes API 6443 und Node-Verwaltungsports nicht öffentlich freigeben.
-ArgoCD ist ausdrücklich über HTTPS am Public Traefik freigegeben; siehe
-[ArgoCD-Zugriff](argocd-access.md). Keine separate Portfreigabe auf seinen Node anlegen.
+Argo CD ist über den Cloudflare-Tunnel `master512` erreichbar. Der Tunnel
+verwendet den internen Traefik auf `.241`. Details stehen unter
+[Argo-CD-Zugriff](argocd-access.md).
 Die IPv6-Firewall muss auch die globalen Node-Adressen schützen. Die Trennung
 der Ingress-Klassen ersetzt keine Router-Firewall oder Mandantenisolation.
 
