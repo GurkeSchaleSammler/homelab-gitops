@@ -20,9 +20,6 @@ spec:
         public:
           address: 192.168.0.240/32
           ipv6Address: 2a02:21b4:4a85:b800::240/128
-          nodeSelectors:
-            - matchLabels:
-                kubernetes.io/hostname: master512
 
         internal:
           address: 192.168.0.241/32
